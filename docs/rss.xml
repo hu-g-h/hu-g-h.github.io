@@ -1,16 +1,2 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Hu.GH Blog</title><link>https://hu-g-h.github.io</link><description>Blog description</description><copyright>Hu.GH Blog</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://hu-g-h.github.io</link></image><lastBuildDate>Tue, 22 Sep 2026 07:28:37 +0000</lastBuildDate><managingEditor>Hu.GH Blog</managingEditor><ttl>60</ttl><webMaster>Hu.GH Blog</webMaster><item><title>基于改进 MobileNetV3_Large 的声纳图像鱼类摄食强度分类</title><link>https://hu-g-h.github.io/post/ji-yu-gai-jin-%20MobileNetV3_Large%20-de-sheng-na-tu-xiang-yu-lei-she-shi-qiang-du-fen-lei.html</link><description># 基于改进 MobileNetV3_Large 的声纳图像鱼类摄食强度分类实验报告
-
-## 1. 实验概述
-
-本实验基于 **U-FFIA** 开源框架（GitHub: FishMaster93/U-FFIA），在 **MRS-FFIA** 数据集的声纳（Sonar Image, SI）子集上，使用改进版 **MobileNetV3_Large** 完成鱼类摄食强度四分类任务。</description><guid isPermaLink="true">https://hu-g-h.github.io/post/ji-yu-gai-jin-%20MobileNetV3_Large%20-de-sheng-na-tu-xiang-yu-lei-she-shi-qiang-du-fen-lei.html</guid><pubDate>Tue, 22 Sep 2026 07:08:53 +0000</pubDate></item><item><title>从零读懂视频图像分类模型</title><link>https://hu-g-h.github.io/post/cong-ling-du-dong-shi-pin-tu-xiang-fen-lei-mo-xing.html</link><description># U-FFIA 代码逐行精讲：从零读视频图像分类模型
-
-&gt; 小白学深度学习系列，把U-FFIA项目的核心代码一行一行讲明白，包含数据流、形状变化、大白话解释。</description><guid isPermaLink="true">https://hu-g-h.github.io/post/cong-ling-du-dong-shi-pin-tu-xiang-fen-lei-mo-xing.html</guid><pubDate>Mon, 21 Sep 2026 01:23:07 +0000</pubDate></item><item><title>跑深度学习模型的全过程</title><link>https://hu-g-h.github.io/post/pao-shen-du-xue-xi-mo-xing-de-quan-guo-cheng.html</link><description># 跑通深度学习模型：声纳图像4分类实战记录
-
-&gt; 从租GPU服务器到跑出87%准确率，全过程记录，踩坑全分享
-
----
-
-## 一、背景
-
-我是刚上岸的研0，方向是水产养殖智能监测。</description><guid isPermaLink="true">https://hu-g-h.github.io/post/pao-shen-du-xue-xi-mo-xing-de-quan-guo-cheng.html</guid><pubDate>Sun, 20 Sep 2026 02:52:59 +0000</pubDate></item><item><title>hu-g-h_learning</title><link>https://hu-g-h.github.io/post/hu-g-h_learning.html</link><description>Hello World!。</description><guid isPermaLink="true">https://hu-g-h.github.io/post/hu-g-h_learning.html</guid><pubDate>Fri, 21 Aug 2026 02:31:42 +0000</pubDate></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Hu.GH Blog</title><link>https://hu-g-h.github.io</link><description>Blog description</description><copyright>Hu.GH Blog</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://hu-g-h.github.io</link></image><lastBuildDate>Tue, 03 Nov 2026 14:54:10 +0000</lastBuildDate><managingEditor>Hu.GH Blog</managingEditor><ttl>60</ttl><webMaster>Hu.GH Blog</webMaster><item><title>hu-g-h_learning</title><link>https://hu-g-h.github.io/post/hu-g-h_learning.html</link><description>Hello World!。</description><guid isPermaLink="true">https://hu-g-h.github.io/post/hu-g-h_learning.html</guid><pubDate>Fri, 21 Aug 2026 02:31:42 +0000</pubDate></item></channel></rss>
